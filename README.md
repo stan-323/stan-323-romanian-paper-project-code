@@ -2,6 +2,8 @@ This folder contains a runnable theory-faithful experiment demo for the manuscri
 
 `Distributed Command-Filtered Adaptive Neural Consensus Tracking for Non-Strict Feedback Multi-Agent Systems with Single-Parameter Learning`
 
+Repository: https://github.com/stan-323/stan-323-romanian-paper-project-code
+
 ## What this code does
 
 - Recreates the paper's simulation setting with `1` leader and `5` heterogeneous followers.
@@ -20,17 +22,7 @@ The short-paper manuscript compresses several derivation details into lumped unk
 
 The comparison script adds bounded unmodeled plant disturbances and evaluates ablated controller variants. It is intended to support the reviewer-requested reproducibility and quantitative comparison; it is not a separate proof of optimality.
 
-
-
 ## Run
-
-From `E:\Codex_Project\罗马尼亚投稿\project_code`:
-
-```powershell
-& 'C:\Users\Lenovo\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe' .\run_demo.py
-```
-
-If the bundled Python runtime does not include `matplotlib`, use a Python environment with `numpy` and `matplotlib` installed, for example:
 
 ```powershell
 python .\run_demo.py
@@ -44,7 +36,7 @@ python .\run_comparison.py
 
 ## Output
 
-The script writes these files to `E:\Codex_Project\罗马尼亚投稿\project_code\results`:
+The scripts write these files to `results/`:
 
 - `fig1.png`
 - `fig2.png`
