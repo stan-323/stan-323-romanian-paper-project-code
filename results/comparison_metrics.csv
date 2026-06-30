@@ -1,0 +1,4 @@
+variant,rms_tracking_error,steady_rms_error_last_5s,peak_tracking_error,control_energy,adaptive_dimension_per_agent
+Proposed CFB + compensation + single-parameter learning,0.0336,0.0256,0.5000,214.14,1
+Without neural adaptive term,0.0336,0.0256,0.5000,213.57,0
+Without auxiliary error compensation,0.0320,0.0262,0.5000,224.81,1
